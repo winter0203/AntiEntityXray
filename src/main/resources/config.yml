@@ -1,0 +1,19 @@
+# Maximum distance (in blocks) at which periodic visibility checks are performed.
+# Set this at least as high as the largest entity tracking range configured by your server.
+max-distance: 128.0
+
+# How often visibility is recalculated. 5 ticks = 0.25 seconds.
+scan-interval-ticks: 5
+
+# Apply the anti-ESP rule to other players as well as non-player entities.
+include-players: true
+
+# Spectators are normally allowed to see entities through blocks.
+ignore-spectators: true
+
+# Players with this permission are not restricted.
+bypass-permission: antientityxray.bypass
+
+# Entity types listed here are never hidden by this plugin.
+# Use Bukkit EntityType names, for example: ENDER_DRAGON, WITHER, ARMOR_STAND.
+excluded-entity-types: []
