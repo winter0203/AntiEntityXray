@@ -1,0 +1,21 @@
+name: AntiEntityXray
+version: 1.0.0
+main: cn.orwoe.antientityxray.AntiEntityXrayPlugin
+description: Hides entities that are blocked from a player's line of sight.
+author: FrostCraft
+api-version: '26.2'
+folia-supported: false
+
+commands:
+  aex:
+    description: AntiEntityXray administration command
+    usage: /aex reload
+    permission: antientityxray.admin
+
+permissions:
+  antientityxray.admin:
+    description: Allows reloading AntiEntityXray configuration
+    default: op
+  antientityxray.bypass:
+    description: Bypasses entity line-of-sight hiding
+    default: op
