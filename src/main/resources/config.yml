@@ -2,8 +2,8 @@
 # Set this at least as high as the largest entity tracking range configured by your server.
 max-distance: 128.0
 
-# How often visibility is recalculated. 5 ticks = 0.25 seconds.
-scan-interval-ticks: 5
+# How often visibility is recalculated. 1 tick = 0.05 seconds at 20 TPS.
+scan-interval-ticks: 1
 
 # Apply the anti-ESP rule to other players as well as non-player entities.
 include-players: true
