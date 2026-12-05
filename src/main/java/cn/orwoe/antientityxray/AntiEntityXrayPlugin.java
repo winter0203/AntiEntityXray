@@ -69,7 +69,7 @@ public final class AntiEntityXrayPlugin extends JavaPlugin implements Listener, 
         reloadConfig();
         maxDistance = Math.max(8.0, getConfig().getDouble("max-distance", 128.0));
         maxDistanceSquared = maxDistance * maxDistance;
-        scanIntervalTicks = Math.max(1, getConfig().getInt("scan-interval-ticks", 5));
+        scanIntervalTicks = Math.max(1, getConfig().getInt("scan-interval-ticks", 1));
         includePlayers = getConfig().getBoolean("include-players", true);
         ignoreSpectators = getConfig().getBoolean("ignore-spectators", true);
         bypassPermission = getConfig().getString("bypass-permission", DEFAULT_BYPASS_PERMISSION);
