@@ -30,7 +30,7 @@ The JAR is generated at `build/libs/AntiEntityXray-1.0.0.jar`.
 ## Configuration
 ```yaml
 max-distance: 128.0
-scan-interval-ticks: 5
+scan-interval-ticks: 1
 include-players: true
 ignore-spectators: true
 bypass-permission: antientityxray.bypass
@@ -38,7 +38,7 @@ excluded-entity-types: []
 ``
 
 - `max-distance`: periodic line-of-sight update distance; set it at least as high as the server's maximum entity tracking range.
-- `scan-interval-ticks`: update interval; 5 ticks is 0.25 seconds.
+- `scan-interval-ticks`: update interval; 1 tick is 0.05 seconds at 20 TPS (one scan per game tick).
 - `include-players`: whether other players are filtered too.
 - `ignore-spectators`: spectators can see through blocks and are exempt by default.
 - `bypass-permission`: permission that exempts a viewer.
